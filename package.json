@@ -1,0 +1,20 @@
+{
+  "name": "git-lite",
+  "version": "1.0.0",
+  "description": "Git-Lite: A Content-Addressable Version Control System in TypeScript",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "visualize": "tsx src/git-lite-viz.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
